@@ -1,0 +1,5 @@
+{
+  "outputDirectory": "./.output/public",
+  "installCommand": "npm install && npm run build",
+  "buildCommand": "echo 1"
+}
